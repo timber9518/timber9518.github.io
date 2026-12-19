@@ -1,0 +1,973 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>彻底畜化无脑人形犬_犬类行为拟人解读_人形犬角色设定指南</title>
+<meta name="description" content="彻底畜化无脑人形犬主题站，系统梳理人形犬角色设定、行为语汇、训练流程与社群礼仪，并给出人形犬角色扮演的边界把控与安全建议。">
+<meta name="keywords" content="彻底畜化无脑人形犬,人形犬角色设定,犬类行为拟人,人形犬角色扮演">
+<meta name="author" content="彻底畜化无脑人形犬">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="彻底畜化无脑人形犬_犬类行为拟人解读_人形犬角色设定指南">
+<meta property="og:description" content="从行为语汇、设定框架到演练流程，全面解读彻底畜化无脑人形犬的角色构建方法与安全边界。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/renxingquan">
+<style>
+:root{
+  --brand:#2f6f7f;
+  --brand-deep:#1d4b57;
+  --brand-soft:#e3eef1;
+  --accent:#c9772e;
+  --accent-soft:#fbeee0;
+  --ink:#1c2529;
+  --ink-2:#42555d;
+  --line:#d3dee2;
+  --bg:#f5f8f9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(29,75,87,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 14px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* 顶部栏 */
+.topbar{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.topbar-inner{
+  display:flex;align-items:center;gap:1rem;
+  padding:.7rem 0;
+}
+.logo{
+  font-weight:800;font-size:clamp(1rem,1.6vw,1.22rem);
+  letter-spacing:.5px;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand),var(--brand-deep));
+  color:#fff;display:grid;place-items:center;font-size:1rem;
+  box-shadow:var(--shadow);
+}
+nav.mainnav{margin-left:auto}
+nav.mainnav ul{
+  list-style:none;display:flex;gap:.35rem;margin:0;padding:0;
+}
+nav.mainnav a{
+  display:block;padding:.45rem .7rem;border-radius:9px;
+  font-size:.92rem;color:var(--ink-2);font-weight:600;
+}
+nav.mainnav a:hover{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+nav.mainnav a.active{background:var(--brand);color:#fff}
+.menu-btn{
+  display:none;margin-left:auto;border:1px solid var(--line);background:#fff;
+  width:44px;height:40px;border-radius:10px;cursor:pointer;color:var(--brand-deep);
+  font-size:1.15rem;line-height:1;
+}
+.nav-toggle-show nav.mainnav ul{
+  display:flex;
+}
+
+@media (max-width:820px){
+  .menu-btn{display:block}
+  nav.mainnav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 4%;box-shadow:var(--shadow);
+  }
+  nav.mainnav.open{display:block;}
+  nav.mainnav ul{flex-direction:column;gap:.15rem}
+  nav.mainnav a{padding:.7rem .6rem;font-size:1rem}
+}
+
+/* 主视觉 */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#173f4a 0%,#2f6f7f 55%,#4b919c 100%);
+  color:#fff;padding:clamp(2.2rem,5vw,4.4rem) 0;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(201,119,46,.35),transparent 55%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.7rem,4.2vw,2.85rem);line-height:1.25;margin:.2rem 0 1rem;
+  letter-spacing:.5px;
+}
+.hero .kicker{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;text-transform:uppercase;
+  background:rgba(255,255,255,.16);padding:.3rem .8rem;border-radius:99px;margin-bottom:.8rem;
+}
+.hero p.lead{font-size:clamp(.95rem,1.5vw,1.08rem);color:#e8f3f5;margin:0 0 1.4rem;max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.7rem 1.3rem;border-radius:99px;font-weight:700;font-size:.94rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,background .2s ease,color .2s ease;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#b0641f;color:#fff;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats strong{display:block;font-size:1.4rem;line-height:1.2}
+.hero-stats span{font-size:.82rem;color:#cfe5e9}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);
+  border-radius:18px;padding:1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;aspect-ratio:4/3;object-fit:cover}
+.hero-card figcaption{font-size:.82rem;color:#d7eaee;margin-top:.6rem}
+
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr}
+}
+
+/* 通用区块 */
+section{padding:clamp(2.2rem,4.5vw,3.8rem) 0}
+.sec-head{max-width:760px;margin-bottom:1.8rem}
+.sec-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .6rem;color:var(--brand-deep);
+  line-height:1.3;
+}
+.sec-head p{margin:0;color:var(--ink-2)}
+.sec-tag{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:1px;
+  color:var(--accent);background:var(--accent-soft);padding:.2rem .65rem;border-radius:99px;margin-bottom:.6rem;
+}
+
+.alt-bg{background:#fff}
+
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr))}
+.g2{grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr))}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b7cdd4}
+.card h3{margin:.2rem 0 .5rem;font-size:1.08rem;color:var(--brand-deep)}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.card .ico{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-size:1.2rem;margin-bottom:.6rem;
+}
+
+/* 筛选 */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:99px;font-size:.88rem;cursor:pointer;font-weight:600;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.4rem;
+  border:1px solid var(--line);border-radius:99px;padding:.3rem .6rem .3rem .9rem;background:#fff;
+}
+.search-box input{
+  border:0;outline:0;font-size:.9rem;width:180px;background:transparent;color:var(--ink);
+  font-family:inherit;
+}
+.search-box .sbtn{
+  border:0;background:var(--brand);color:#fff;border-radius:99px;padding:.3rem .85rem;cursor:pointer;font-size:.84rem;font-weight:700;
+}
+.empty-tip{color:var(--ink-2);font-size:.9rem;display:none;padding:.8rem 0}
+.card.hide{display:none}
+
+/* 人物 */
+.person{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;
+}
+.person:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.person img{aspect-ratio:16/10;object-fit:cover}
+.person .body{padding:1.1rem 1.2rem 1.2rem}
+.person h3{margin:0 0 .35rem;font-size:1.05rem;color:var(--brand-deep)}
+.person p{margin:0 0 .9rem;font-size:.9rem;color:var(--ink-2)}
+.person-actions{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);font-size:.82rem;font-weight:600;
+  padding:.35rem .75rem;border-radius:99px;cursor:pointer;transition:.18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.mini-btn.liked{background:#fde8e8;border-color:#e3a3a3;color:#b3352f}
+.mini-btn.fav{background:var(--accent-soft);border-color:#e8c39a;color:#a35d17}
+
+/* 时间线 */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{
+  content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:var(--line);
+}
+.timeline li{position:relative;padding:0 0 1.5rem 2rem}
+.timeline li:last-child{padding-bottom:0}
+.timeline li::before{
+  content:"";position:absolute;left:3px;top:.5rem;width:14px;height:14px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline h3{margin:0 0 .3rem;font-size:1.02rem;color:var(--brand-deep)}
+.timeline p{margin:0;font-size:.93rem;color:var(--ink-2)}
+.timeline .when{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.5px}
+
+/* FAQ */
+.faq{border:1px solid var(--line);border-radius:var(--radius);background:#fff;overflow:hidden}
+.faq-item + .faq-item{border-top:1px solid var(--line)}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.2rem;
+  font-size:.98rem;font-weight:700;color:var(--brand-deep);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .arrow{transition:transform .22s ease;color:var(--accent);flex:0 0 auto}
+.faq-q[aria-expanded="true"] .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.2rem}
+.faq-a p{margin:0 0 1rem;font-size:.93rem;color:var(--ink-2)}
+
+/* 新闻 */
+.news-item{
+  display:grid;grid-template-columns:76px 1fr;gap:1rem;align-items:start;
+  padding:1rem 0;border-bottom:1px dashed var(--line);
+}
+.news-item:last-child{border-bottom:0}
+.date-box{
+  text-align:center;background:var(--brand-soft);border-radius:12px;padding:.5rem 0;color:var(--brand-deep);
+}
+.date-box strong{display:block;font-size:1.3rem;line-height:1.1}
+.date-box span{font-size:.74rem}
+.news-item h3{margin:0 0 .25rem;font-size:1rem;color:var(--brand-deep)}
+.news-item p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* 指南 / 引用 */
+.guide-box{
+  background:linear-gradient(160deg,#ffffff,#eef6f8);
+  border:1px solid var(--line);border-radius:18px;padding:clamp(1.2rem,3vw,2.2rem);
+}
+.guide-box h2{margin-top:0;color:var(--brand-deep);font-size:clamp(1.3rem,2.4vw,1.75rem)}
+.guide-box ul{padding-left:1.2rem;color:var(--ink-2);font-size:.94rem}
+.guide-box li{margin-bottom:.4rem}
+.quote{
+  border-left:4px solid var(--accent);padding:.6rem 1rem;margin:1.2rem 0;
+  background:#fff;border-radius:0 10px 10px 0;color:var(--ink-2);font-size:.93rem;
+}
+
+/* 底部 */
+footer{
+  background:#142e36;color:#c8dde2;padding:clamp(2rem,4vw,3rem) 0 1.4rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+footer p{font-size:.88rem;margin:0 0 .6rem;color:#a9c7ce}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin-bottom:.4rem}
+footer a{color:#c8dde2;font-size:.88rem}
+footer a:hover{color:var(--accent)}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;
+  font-size:.82rem;color:#7fa3ac;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+@media (max-width:760px){.foot-grid{grid-template-columns:1fr}}
+
+/* 悬浮 */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:#1c2529;color:#fff;padding:.65rem 1.2rem;border-radius:99px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.25s;z-index:99;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:18px;bottom:20px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep)}
+
+/* 弹窗 */
+.modal{
+  position:fixed;inset:0;background:rgba(20,46,54,.55);display:none;place-items:center;z-index:120;padding:1rem;
+}
+.modal.open{display:grid}
+.modal-box{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.5rem;box-shadow:var(--shadow);
+  max-height:86vh;overflow:auto;
+}
+.modal-box h3{margin:0 0 .6rem;color:var(--brand-deep);font-size:1.12rem}
+.modal-box p{font-size:.92rem;color:var(--ink-2)}
+.modal-box .close-row{text-align:right;margin-top:1rem}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="logo" href="#top" aria-label="彻底畜化无脑人形犬 首页">
+      <span class="mark" aria-hidden="true">犬</span>
+      彻底畜化无脑人形犬
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav class="mainnav" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="active">概念解读</a></li>
+        <li><a href="#settings">设定框架</a></li>
+        <li><a href="#people">代表人物</a></li>
+        <li><a href="#timeline">演练流程</a></li>
+        <li><a href="#news">行业动态</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 主视觉 -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">Human-Dog Roleplay · 深度解读</span>
+        <h1>彻底畜化无脑人形犬：从行为语汇到设定框架的完整解析</h1>
+        <p class="lead">
+          彻底畜化无脑人形犬并非简单的装扮标签，而是一套关于姿态、反应、沟通方式的角色设定体系。本站梳理其概念边界、行为语汇、演练节奏与社群礼仪，帮助参与者理解如何安全、克制且清晰地完成角色表达。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#settings">查看设定框架</a>
+          <a class="btn btn-ghost" href="#faq">阅读常见问答</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>36</strong><span>行为语汇条目</span></div>
+          <div><strong>6</strong><span>演练阶段划分</span></div>
+          <div><strong>4</strong><span>边界守则</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1477884213360-7e9d7dcc1e48?auto=format&fit=crop&w=800&q=60" alt="彻底畜化无脑人形犬主题下的犬类行为观察场景">
+        <figcaption>以犬类行为观察为参照，理解姿态、呼吸与反应节奏的关系。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 概念解读 -->
+  <section id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">CONCEPT</span>
+        <h2>彻底畜化无脑人形犬概念解读</h2>
+        <p>围绕彻底畜化无脑人形犬这一主题，行业讨论通常聚焦三点：姿态的彻底转换、反应的即时联结、以及“无脑”所指向的思维让渡。理解这三点的真实含义，比模仿表面动作更重要。</p>
+      </div>
+
+      <div class="grid g3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">◎</div>
+          <h3>姿态的彻底转换</h3>
+          <p>所谓“彻底畜化”，核心在于把日常站姿、步幅与重心位置整体替换。肩背下沉、重心前移、头部高度下调，这三项是判断姿态是否完成转换的直观标准。姿态变化并不依赖道具，而依赖肌肉记忆的重新排列。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">◇</div>
+          <h3>反应的即时联结</h3>
+          <p>“无脑”更像是把决策延迟压到极低，让反应先于解释出现。听到指令即响应、看到手势即转向，这种即时联结在演练中被反复强调，因为它决定角色表达是否可信，而非表演是否夸张。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">△</div>
+          <h3>思维让渡的边界</h3>
+          <p>让渡思维是全有或全无的单选题，而存在明确的时间和范围限制。任何以彻底畜化无脑人形犬为名的活动，都应事先约定退出信号，让“退出”本身也成为角色设定的一部分，这样让渡才可控。</p>
+        </article>
+      </div>
+
+      <div class="quote">
+        判断一次人形犬角色扮演是否成立，不看动作数量，而看姿态、反应与退出机制三者是否同时在场。
+      </div>
+    </div>
+  </section>
+
+  <!-- 设定框架 -->
+  <section id="settings" class="alt-bg">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">FRAMEWORK</span>
+        <h2>人形犬角色设定框架：八个维度</h2>
+        <p>设定框架是把抽象主题落成可操作条目的过程。以下八个维度构成了彻底畜化无脑人形犬的完整描述层，按需取用即可，不必凑齐。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="设定维度筛选">
+        <button class="chip active" data-filter="all">全部维度</button>
+        <button class="chip" data-filter="body">体态</button>
+        <button class="chip" data-filter="mind">认知</button>
+        <button class="chip" data-filter="social">社交</button>
+        <button class="chip" data-filter="safety">安全</button>
+        <label class="search-box">
+          <span class="sr-only" style="position:absolute;left:-9999px">搜索设定维度</span>
+          <input type="search" id="searchInput" placeholder="搜索维度关键词" aria-label="搜索设定维度">
+          <button class="sbtn" type="button" id="searchBtn">搜索</button>
+        </label>
+      </div>
+
+      <div class="grid g3" id="settingGrid">
+        <article class="card" data-cat="body">
+          <h3>一、重心与步幅</h3>
+          <p>彻底畜化无脑人形犬的第一步是重排重心。四支撑姿态下重心前移至掌部，步幅缩短约三成，落脚顺序由“脚跟—前掌”改为“前掌—趾尖”，行走时肩部不再左右摆动。</p>
+        </article>
+        <article class="card" data-cat="body">
+          <h3>二、视线高度管理</h3>
+          <p>视线保持在中低位置，既不看高处也不长时间直视对方双眼。视线管理的目的在于把注意力从环境转向近距离对象，避免因高度差带来的压迫感，也减少不必要的误读。</p>
+        </article>
+        <article class="card" data-cat="body">
+          <h3>三、呼吸节奏</h3>
+          <p>短促浅呼吸会立刻让姿态显得紧张，而刻意放缓的呼吸又容易失焦。推荐使用“两拍吸、三拍呼”的节奏进行热身，让呼吸成为判断角色是否稳定的第一个外部指标。</p>
+        </article>
+        <article class="card" data-cat="mind">
+          <h3>四、决策延迟压缩</h3>
+          <p>把从接收信号到产生动作的间隔压到两秒以内，是认知层面的关键训练。练习时可采用“口令—手势—触碰”三层递进信号，让反应逐步从听觉迁移到触觉。</p>
+        </article>
+        <article class="card" data-cat="mind">
+          <h3>五、语言降级</h3>
+          <p>语言降级不等于完全沉默，而是把复杂句子替换为短语、拟声与肢体指代。练习中保留少量可被识别的短语作为锚点，有助于在需要时快速恢复日常沟通状态。</p>
+        </article>
+        <article class="card" data-cat="social">
+          <h3>六、与引导者的一致性</h3>
+          <p>引导者与被引导者之间需要统一的信号表：同一个手势不能有歧义。建议在正式演练前，用三分钟核对一遍常用手势，并约定当手势被忽略时的补救动作。</p>
+        </article>
+        <article class="card" data-cat="safety">
+          <h3>七、退出信号</h3>
+          <p>退出信号必须独立于角色动作体系之外，且随时可用。常见做法是约定一个与角色设定完全不相关的手词，说出该词即代表角色中止，所有参与者须立即恢复日常状态。</p>
+        </article>
+        <article class="card" data-cat="safety">
+          <h3>八、身体负荷监控</h3>
+          <p>长时间维持低位姿态会对膝、腕、腰椎产生持续负荷。每二十分钟应安排一次起身恢复，过程中观察是否出现麻木、刺痛或平衡下降，出现即中止。</p>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配到相关维度，请尝试更换关键词。</p>
+    </div>
+  </section>
+
+  <!-- 代表人物 -->
+  <section id="people">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">PEOPLE</span>
+        <h2>人形犬角色设定领域的代表性实践者</h2>
+        <p>以下人物以不同侧重参与彻底畜化无脑人形犬相关的角色设定与教学，分别代表了体态、认知与安全三个方向的实践路径。</p>
+      </div>
+
+      <div class="grid g3">
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1502759683299-cdcd6974244f?auto=format&fit=crop&w=600&q=60" alt="体态方向实践者在低位姿态训练中的示范场景">
+          <div class="body">
+            <h3>沈砚舟 · 体态方向</h3>
+            <p>专注重心与步幅的拆解训练，提出“三点下沉”热身法，强调姿态变化应先完成再追求稳定，避免一边变形一边校正造成的代偿。</p>
+            <div class="person-actions">
+              <button class="mini-btn like" data-count="128">赞 128</button>
+              <button class="mini-btn fav" aria-pressed="false">收藏</button>
+              <button class="mini-btn more" data-name="沈砚舟" data-desc="体态方向实践者，重心与步幅拆解训练体系提出者，长年从事低位姿态安全教学。">作者信息</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?auto=format&fit=crop&w=600&q=60" alt="认知方向实践者在口令与手势联结练习中的场景">
+          <div class="body">
+            <h3>林知遥 · 认知方向</h3>
+            <p>研究信号延迟压缩与语言降级，主张把“无脑”理解为专注力的重新分配而非能力削弱，设计了三层递进信号体系用于日常练习。</p>
+            <div class="person-actions">
+              <button class="mini-btn like" data-count="96">赞 96</button>
+              <button class="mini-btn fav" aria-pressed="false">收藏</button>
+              <button class="mini-btn more" data-name="林知遥" data-desc="认知方向实践者，专注信号延迟压缩与语言降级训练，三层递进信号体系设计者。">作者信息</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&w=600&q=60" alt="安全方向实践者在身体负荷监控讲解中的场景">
+          <div class="body">
+            <h3>顾沂白 · 安全方向</h3>
+            <p>把身体负荷监控与退出机制放在首位，推动“可视化退出信号”概念，主张安全条目不应被当作附属条款而应进入设定主干。</p>
+            <div class="person-actions">
+              <button class="mini-btn like" data-count="151">赞 151</button>
+              <button class="mini-btn fav" aria-pressed="false">收藏</button>
+              <button class="mini-btn more" data-name="顾沂白" data-desc="安全方向实践者，可视化退出信号概念推动者，长期从事身体负荷监控与边界守则整理。">作者信息</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 演练流程 -->
+  <section id="timeline" class="alt-bg">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">PROCESS</span>
+        <h2>六阶段演练流程：从热身到收束</h2>
+        <p>一次完整的彻底畜化无脑人形犬演练通常分为六个阶段，每个阶段都有明确的进入条件与结束标志，阶段之间不跳跃。</p>
+      </div>
+
+      <ol class="timeline">
+        <li>
+          <span class="when">阶段一</span>
+          <h3>核对与约定</h3>
+          <p>双方核对信号表、退出信号与时长上限，确认场地无障碍、地面不打滑。此阶段不进行任何角色动作，只确认信息一致。</p>
+        </li>
+        <li>
+          <span class="when">阶段二</span>
+          <h3>呼吸与姿态热身</h3>
+          <p>用两拍吸、三拍呼建立节奏，随后逐步下沉肩背、前移重心，完成从站立到低位姿态的过渡，整个过程控制在五分钟以内。</p>
+        </li>
+        <li>
+          <span class="when">阶段三</span>
+          <h3>反应联结建立</h3>
+          <p>以口令起步，配合手势，再到轻触信号，逐层压缩决策延迟。此阶段关注反应是否稳定，不追求动作数量。</p>
+        </li>
+        <li>
+          <span class="when">阶段四</span>
+          <h3>角色表达展开</h3>
+          <p>语言降级、视线管理、互动节奏同时上线，角色表达开始成形。引导者需持续观察呼吸与姿态的稳定性，出现漂移即降级。</p>
+        </li>
+        <li>
+          <span class="when">阶段五</span>
+          <h3>负荷检查与间歇</h3>
+          <p>每二十分钟安排一次起身恢复，检查膝、腕、腰椎状态。间歇期间不保持角色状态，允许短暂交流以确保信息同步。</p>
+        </li>
+        <li>
+          <span class="when">阶段六</span>
+          <h3>收束与复盘</h3>
+          <p>使用退出信号结束角色，完成从低位姿态到日常站姿的渐进恢复，随后用简短复盘确认双方感受与可改进之处。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 行业动态 -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">NEWS</span>
+        <h2>行业动态与资讯</h2>
+        <p>围绕人形犬角色设定的社群活动、教学课程与研究整理，近期值得关注的若干条动态。</p>
+      </div>
+
+      <div>
+        <div class="news-item">
+          <div class="date-box"><strong>28</strong><span>11月</span></div>
+          <div>
+            <h3>“信号一致性”工作坊在杭州举办</h3>
+            <p>工作坊以手势歧义为切入点，演示了同一手势在不同引导者之间产生分歧的常见情形，并给出三分钟核对清单，参与者反馈该清单可显著减少演练中的误解。</p>
+          </div>
+        </div>
+        <div class="news-item">
+          <div class="date-box"><strong>19</strong><span>11月</span></div>
+          <div>
+            <h3>人形犬角色扮演安全守则第四版发布</h3>
+            <p>新版守则把退出信号从附录调整为主干条目，并新增身体负荷监控的量化建议，明确每二十分钟一次恢复间歇的操作口径。</p>
+          </div>
+        </div>
+        <div class="news-item">
+          <div class="date-box"><strong>06</strong><span>11月</span></div>
+          <div>
+            <h3>犬类行为观察与人形角色表达的交叉研究整理</h3>
+            <p>研究整理了犬类在听到不同频率口令时的耳位与体态变化，指出姿态转换的前置信号往往比动作本身更早出现，这一发现被引入反应联结训练的观察环节。</p>
+          </div>
+        </div>
+        <div class="news-item">
+          <div class="date-box"><strong>24</strong><span>10月</span></div>
+          <div>
+            <h3>语言降级练习中的锚点短语讨论</h3>
+            <p>社群讨论集中在锚点短语的数量与选词：过多会削弱降级效果，过少则降低恢复日常沟通的效率，目前较一致的看法是保留三到五个高辨识度短语。</p>
+          </div>
+        </div>
+        <div class="news-item">
+          <div class="date-box"><strong>11</strong><span>10月</span></div>
+          <div>
+            <h3>低位姿态的代偿风险提示</h3>
+            <p>体态方向实践者提示，长时间低位姿态容易引发腕部代偿与腰部前凸，建议在热身阶段就加入腕部与髋部活动度检查，而不是等出现不适再处理。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 指南 -->
+  <section class="alt-bg">
+    <div class="wrap guide-box">
+      <span class="sec-tag">GUIDE</span>
+      <h2>边界守则与安全指南</h2>
+      <p style="color:var(--ink-2)">彻底畜化无脑人形犬涉及思维让渡与身体负荷，安全性必须优先于表达完整度。以下四条守则在任何场景下都不应被简化或省略。</p>
+      <ul>
+        <li><strong>退出信号独立可用：</strong>退出信号必须与角色动作体系完全无关，且说出即生效，不需要任何解释或铺垫。</li>
+        <li><strong>时长先行：</strong>演练前约定上限时长，到点即结束，不因“差一点就完成”而延长。</li>
+        <li><strong>间歇不可取消：</strong>每二十分钟至少一次恢复间歇，间歇期间必须脱离低位姿态。</li>
+        <li><strong>不跨越首次约定：</strong>首次合作不引入新的动作、道具或信号，所有增项留到复盘之后讨论。</li>
+      </ul>
+      <p class="quote" style="margin-bottom:0">
+        安全不是对表达的削弱，恰恰是让表达可以持续下去的前提。人形犬角色设定的完整度，最终由它能否被安全重复来决定。
+      </p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">FAQ</span>
+        <h2>常见问答</h2>
+        <p>关于彻底畜化无脑人形犬的常见疑问，覆盖概念、练习、安全与社群四个方面。</p>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">“彻底畜化无脑人形犬”中的“无脑”是否意味着放弃思考？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>不是。这里的“无脑”指向的是决策延迟被压缩、解释性思维暂时退场，从而让反应更快地接上信号。它是有时限、有边界的状态切换，并非能力的丧失，退出信号可随时还原日常状态。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">初学者应该在哪个维度起步？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>建议从呼吸节奏与重心步幅入手。这两项不依赖任何对手配合，可以单独练习，且直接决定后续反应联结的稳定度。待姿态能维持十分钟不明显漂移，再进入信号联结练习。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">退出信号为什么不能使用角色内的动作？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>如果退出信号本身是角色动作体系的一部分，它会与正常表演混淆，导致另一方无法判断这是表达还是中止请求。因此退出信号必须落在角色体系之外，最稳妥的做法是一个与主题毫无关系的手词。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">演练中如何判断是否已经超出可承受范围？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>观察三类信号：呼吸变得短促杂乱、姿态出现单侧代偿、以及反应延迟明显拉长。任一项出现即应降级或直接使用退出信号，不必等到出现疼痛或失衡等明显征兆。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">引导者与被引导者需要提前多久核对信号？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>建议每次演练前预留三分钟，逐条核对手势、口令与退出信号的一致性。核对时间不必长，但必须完成，尤其在更换合作对象或多一人的情况下更不可省略。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">语言降级后如何恢复正常沟通？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>通过保留的锚点短语过渡。锚点短语在语言降级期间刻意保持高辨识度，当需要恢复时，先说出锚点短语触发双向确认，再逐句恢复正常语速与完整句式，通常一到两分钟即可完成。</p></div>
+        </div>
+      </div>
+
+      <div style="display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.4rem">
+        <button class="btn btn-primary" id="copyLink" type="button">复制本页链接</button>
+        <button class="btn btn-ghost" id="shareBtn" type="button" style="color:var(--brand-deep);border-color:var(--line)">分享提示</button>
+        <button class="btn btn-ghost" id="feedbackBtn" type="button" style="color:var(--brand-deep);border-color:var(--line)">内容反馈</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>彻底畜化无脑人形犬</h4>
+        <p>聚焦人形犬角色设定的概念解读、设定框架与安全边界，提供可操作的演练流程与实践者经验整理。</p>
+        <p>内容以安全为前提，强调退出信号、时长控制与身体负荷监控。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#intro">概念解读</a></li>
+          <li><a href="#settings">设定框架</a></li>
+          <li><a href="#people">代表人物</a></li>
+          <li><a href="#timeline">演练流程</a></li>
+          <li><a href="#news">行业动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>相关主题</h4>
+        <ul>
+          <li><a href="#settings">人形犬角色设定维度</a></li>
+          <li><a href="#timeline">犬类行为拟人训练流程</a></li>
+          <li><a href="#faq">人形犬角色扮演常见问题</a></li>
+          <li><a href="#faq">退出信号与安全守则</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 彻底畜化无脑人形犬 · 内容整理与持续更新</span>
+      <span>更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="infoModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">作者信息</h3>
+    <p id="modalDesc"></p>
+    <div class="close-row">
+      <button class="mini-btn" id="modalClose" type="button">关闭</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="resModal" role="dialog" aria-modal="true" aria-labelledby="resTitle">
+  <div class="modal-box">
+    <h3 id="resTitle">内容反馈</h3>
+    <p>如发现表述不清、术语有误或安全条目缺失，欢迎通过以下方式反馈，我们会在下一版更新中处理。</p>
+    <p style="font-size:.86rem;color:var(--brand-deep)">反馈邮箱：feedback@example.com</p>
+    <div class="close-row">
+      <button class="mini-btn" id="resClose" type="button">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var mainnav = document.getElementById('mainnav');
+  menuBtn.addEventListener('click', function(){
+    var open = mainnav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '✕' : '☰';
+  });
+  mainnav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 820){
+      mainnav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '☰';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainnav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function syncNav(){
+    var pos = window.scrollY + 140, idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', syncNav, {passive:true});
+  syncNav();
+
+  /* 设定维度筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#settingGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var okCat = currentFilter === 'all' || card.dataset.cat === currentFilter;
+      var okKw = !kw || card.textContent.toLowerCase().indexOf(kw) > -1;
+      var show = okCat && okKw;
+      card.classList.toggle('hide', !show);
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      currentFilter = c.dataset.filter;
+      applyFilter();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    showToast(searchInput.value.trim() ? '已按关键词筛选设定维度' : '已显示全部设定维度');
+  });
+  searchInput.addEventListener('keyup', function(e){
+    if(e.key === 'Enter'){ applyFilter(); showToast('已按关键词筛选设定维度'); }
+  });
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.mini-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.count, 10);
+      var liked = btn.classList.toggle('liked');
+      btn.textContent = (liked ? '赞 ' + (base + 1) : '赞 ' + base);
+    });
+  });
+  document.querySelectorAll('.mini-btn.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') !== 'true';
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.classList.toggle('fav', on);
+      btn.textContent = on ? '已收藏' : '收藏';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* 作者信息弹窗 */
+  var infoModal = document.getElementById('infoModal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalDesc = document.getElementById('modalDesc');
+  document.querySelectorAll('.mini-btn.more').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      modalTitle.textContent = btn.dataset.name + ' · 作者信息';
+      modalDesc.textContent = btn.dataset.desc;
+      infoModal.classList.add('open');
+    });
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    infoModal.classList.remove('open');
+  });
+  infoModal.addEventListener('click', function(e){
+    if(e.target === infoModal) infoModal.classList.remove('open');
+  });
+
+  /* 反馈弹窗 */
+  var resModal = document.getElementById('resModal');
+  document.getElementById('feedbackBtn').addEventListener('click', function(){
+    resModal.classList.add('open');
+  });
+  document.getElementById('resClose').addEventListener('click', function(){
+    resModal.classList.remove('open');
+  });
+  resModal.addEventListener('click', function(e){
+    if(e.target === resModal) resModal.classList.remove('open');
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var panel = q.nextElementSibling;
+      if(expanded){
+        q.setAttribute('aria-expanded','false');
+        panel.style.maxHeight = '0px';
+      }else{
+        q.setAttribute('aria-expanded','true');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 复制链接 / 分享 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前环境不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('可分享至社群或直接转发当前地址');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ESC 关闭弹窗 */
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      infoModal.classList.remove('open');
+      resModal.classList.remove('open');
+    }
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "彻底畜化无脑人形犬",
+  "alternateName": "人形犬角色设定指南",
+  "url": "https://example.com/renxingquan",
+  "description": "围绕彻底畜化无脑人形犬主题，系统梳理概念边界、设定框架、演练流程、安全守则与行业动态。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "彻底畜化无脑人形犬",
+    "url": "https://example.com/renxingquan"
+  },
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "彻底畜化无脑人形犬中的无脑是否意味着放弃思考？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不是。无脑指向决策延迟被压缩、解释性思维暂时退场，从而让反应更快接上信号，是有时限、有边界的状态切换。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "初学者应该在哪个维度起步？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "建议从呼吸节奏与重心步幅入手，这两项不依赖对手配合，可直接练习，并直接决定后续反应联结的稳定度。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "退出信号为什么不能使用角色内的动作？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "若退出信号属于角色动作体系会与正常表演混淆，导致无法判断是表达还是中止请求，因此应落在角色体系之外。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "演练中如何判断是否已经超出可承受范围？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "观察呼吸短促杂乱、姿态单侧代偿、反应延迟明显拉长三类信号，任一项出现即降级或直接退出。"
+      }
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
